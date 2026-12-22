@@ -7,7 +7,7 @@ to predict skipped songs, and a small Streamlit app that works with anyone's Spo
 The data is a public Spotify streaming history from Kaggle. The code is written so it also
 works on a real Spotify export.
 
-![App](images/app.png)
+
 
 ## Steps
 
